@@ -1,0 +1,23 @@
+# 보안 및 환경 변수 차단
+.env
+.env.local
+.env.*.local
+*.env
+
+# 파이썬 바이트코드 및 캐시 차단
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 가상환경
+venv/
+.venv/
+env/
+ENV/
+
+# IDE 및 OS 시스템 파일
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
